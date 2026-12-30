@@ -1,0 +1,30 @@
+<!--{"title":"Minecraft Bedrock Recipe Maker: Custom Crafting Recipes | Nimdoo","description":"Create custom crafting and furnace recipes for Minecraft Bedrock. Choose any item, add as many recipes as you like and download one free .mcaddon.","class":"tool","script":"recipe-maker.js","tool":"Minecraft Bedrock Recipe Maker"}-->
+<h1>Recipe Maker</h1>
+<p class="lead">Craft saddles, name tags or anything else your own way. Build a list of recipes and get one add-on for Minecraft Bedrock.</p>
+<div class="bench px">
+<div>
+<fieldset><legend>Kind of recipe</legend><div class="seg"><label><input type="radio" name="type" value="shaped" checked>Exact shape</label><label><input type="radio" name="type" value="shapeless">Any order</label><label><input type="radio" name="type" value="smelt">Cooked</label></div></fieldset>
+<fieldset id="table"><legend>Crafting grid</legend><p class="hint">Choose an item, then tap the slots it goes in. Tap again to clear a slot.</p><br><div class="craft" id="craft"></div><br><button type="button" class="btn alt px" id="clear">Clear grid</button></fieldset>
+<div id="smelt"><div id="input"></div><br><fieldset><legend>Cooked in</legend><label class="check"><input type="checkbox" name="station" value="furnace" checked>Furnace</label><label class="check"><input type="checkbox" name="station" value="blast_furnace">Blast furnace</label><label class="check"><input type="checkbox" name="station" value="smoker">Smoker</label><label class="check"><input type="checkbox" name="station" value="campfire">Campfire</label></fieldset></div>
+<div id="result"></div>
+<div class="row" id="countbox"><label>How many<input id="count" type="number" min="1" max="64" value="1"></label></div>
+</div>
+<div class="view"><div class="stick">
+<button type="button" class="btn alt px" id="add">Add to list</button>
+<h2>Your recipes</h2>
+<p class="hint" id="empty">Nothing here yet. Set up a recipe, then add it to the list.</p>
+<ul class="list" id="list"></ul>
+<label>Add-on name<input id="name" maxlength="40" placeholder="My recipes"></label>
+<button class="btn px" id="make" disabled>Download add-on</button>
+<div class="done" id="done" role="status"></div><div class="fail" id="fail" role="alert"></div>
+</div></div>
+</div>
+<section class="text px">
+<h2>Exact shape or any order?</h2>
+<p>With an exact shape, items must sit in the pattern you drew, like a pickaxe. The pattern can go anywhere in the grid that it fits. With any order, only the items matter, like making dye.</p>
+<h2>Good to know</h2>
+<h3>Can I change a recipe the game already has?</h3><p>Your recipe is added next to the normal one. Both work, unless they use the same pattern, in which case the game may only offer one of them. Use a pattern that isn't taken.</p>
+<h3>Can I use it on an existing world?</h3><p>Yes. Activate the add-on in the world's Behavior Packs. Make a copy of the world first if you care about it.</p>
+<h3>Which version do I need?</h3><p>Minecraft Bedrock 1.21.90 or newer.</p>
+</section>
+<nav class="more" aria-label="Other tools">{{OTHERS}}</nav>

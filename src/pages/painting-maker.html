@@ -1,0 +1,28 @@
+<!--{"title":"Minecraft Bedrock Painting Maker: Custom Paintings Add-on | Nimdoo","description":"Turn any picture into a Minecraft Bedrock painting, from 1x1 up to 8x8 blocks. Adds new paintings and keeps the originals. Free .mcaddon download, no account.","class":"tool","script":"painting-maker.js","tool":"Minecraft Bedrock Painting Maker"}-->
+<h1>Custom Paintings</h1>
+<p class="lead">Add new paintings to Minecraft Bedrock from your own pictures. The original paintings stay as they are.</p>
+<div class="bench px">
+<div>
+<label class="drop" id="drop"><input type="file" accept="image/*" multiple><b>Add pictures</b>PNG, JPG or WebP. Drop them here or tap to choose.</label>
+<ul class="paint" id="list"></ul>
+<fieldset><legend>Detail</legend><div class="seg"><label><input type="radio" name="detail" value="16">Pixel art</label><label><input type="radio" name="detail" value="64" checked>Sharp</label><label><input type="radio" name="detail" value="128">Photo</label></div></fieldset>
+<div class="row"><label>Frame<select id="frame"><option value="oak">Oak</option><option value="dark">Dark wood</option><option value="gold">Gold</option><option value="white">White</option><option value="none">No frame</option></select></label>
+<label>Add-on name<input id="name" maxlength="40" placeholder="My paintings"></label></div>
+</div>
+<div class="view"><div class="stick">
+<canvas id="wall" role="img" aria-label="Preview of the painting on a wall"></canvas>
+<p id="size" class="hint" aria-live="polite"></p>
+<button class="btn px" id="make" disabled>Download add-on</button>
+<div class="done" id="done" role="status"></div><div class="fail" id="fail" role="alert"></div>
+</div></div>
+</div>
+<section class="text px">
+<h2>Hang one in your world</h2>
+<ol><li>Add a picture, then choose how many blocks wide and high it should be.</li><li>Download the add-on and open the file. Minecraft imports it.</li><li>Edit your world, open Behavior Packs, and activate the add-on. Check that its resource pack is on too.</li><li>Take the painting from the Construction tab, or put a normal painting in a stonecutter to make one in survival.</li><li>Place it on the bottom left block of the space. It fills in to the right and upwards.</li></ol>
+<h2>Good to know</h2>
+<h3>Will it replace the paintings in the game?</h3><p>No. Each picture becomes a new item with its own name, so normal paintings keep working.</p>
+<h3>Can friends see my paintings?</h3><p>Yes, when the add-on is active in the world they join. They are asked to download it as they enter.</p>
+<h3>Which version do I need?</h3><p>Minecraft Bedrock 1.21.90 or newer, on phone, tablet, Windows or console. Java Edition uses a different format and isn't supported here.</p>
+<h3>Are my pictures uploaded?</h3><p>No. The add-on is built in your browser and your pictures stay on your device.</p>
+</section>
+<nav class="more" aria-label="Other tools">{{OTHERS}}</nav>

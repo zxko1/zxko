@@ -1,0 +1,31 @@
+<!--{"title":"Minecraft Bedrock Item Maker: Custom Sword, Food & Item Add-on | Nimdoo","description":"Make a custom Minecraft Bedrock item from a picture. Set sword damage, food points, stack size and a crafting recipe, then download a free .mcaddon.","class":"tool","script":"item-maker.js","tool":"Minecraft Bedrock Item Maker"}-->
+<h1>Item Maker</h1>
+<p class="lead">Turn a picture into a new item for Minecraft Bedrock, with its own stats and crafting recipe.</p>
+<div class="bench px">
+<div>
+<label class="drop" id="drop"><input type="file" accept="image/*"><b>Choose a picture</b>A PNG with a see-through background looks best.</label>
+<label>Name<input id="name" maxlength="40" placeholder="Ruby Sword"></label>
+<fieldset><legend>What is it?</legend><div class="seg"><label><input type="radio" name="type" value="sword" checked>Sword</label><label><input type="radio" name="type" value="food">Food</label><label><input type="radio" name="type" value="item">Just an item</label></div></fieldset>
+<div class="row" data-for="sword"><label>Attack damage<input id="damage" type="number" min="1" max="100" value="8"></label><label>Durability<input id="durability" type="number" min="1" max="10000" value="1500"></label></div>
+<div class="row" data-for="food"><label>Hunger points (20 is full)<input id="nutrition" type="number" min="1" max="20" value="6"></label><label class="check"><input id="always" type="checkbox">Can eat when full</label></div>
+<div class="row" data-for="food item"><label>Stack size<input id="stack" type="number" min="1" max="64" value="64"></label><label>Made per craft<input id="count" type="number" min="1" max="64" value="1"></label></div>
+<label class="check"><input id="glint" type="checkbox">Enchanted shine</label>
+<fieldset><legend>Recipe (optional)</legend><p class="hint">Choose an item, then tap the slots it goes in. Tap again to clear a slot.</p><br><div class="craft" id="craft"></div><br><button type="button" class="btn alt px" id="clear">Clear recipe</button></fieldset>
+</div>
+<div class="view"><div class="stick">
+<canvas id="preview" role="img" aria-label="Preview of your item in an inventory slot"></canvas>
+<fieldset><legend>Texture size</legend><div class="seg"><label><input type="radio" name="size" value="16" checked>16 × 16</label><label><input type="radio" name="size" value="32">32 × 32</label><label><input type="radio" name="size" value="64">64 × 64</label></div></fieldset>
+<button class="btn px" id="make">Download add-on</button>
+<div class="done" id="done" role="status"></div><div class="fail" id="fail" role="alert"></div>
+</div></div>
+</div>
+<section class="text px">
+<h2>Make a good item texture</h2>
+<p>Normal Minecraft items are 16 × 16 pixels. If you have pixel art at that size, it is copied exactly. Photos are shrunk, so simple shapes with strong outlines work better than busy scenes.</p>
+<p>Swords are held by the bottom left corner, so draw the handle there and point the blade at the top right.</p>
+<h2>Good to know</h2>
+<h3>How much damage is normal?</h3><p>In Bedrock, an iron sword shows +6 Attack Damage and a netherite sword shows +8. Damage of 20 or more kills an unarmored player in one hit.</p>
+<h3>Do I need a recipe?</h3><p>No. Without one, the item is still in the creative inventory, and you can use the give command.</p>
+<h3>Which version do I need?</h3><p>Minecraft Bedrock 1.21.90 or newer.</p>
+</section>
+<nav class="more" aria-label="Other tools">{{OTHERS}}</nav>

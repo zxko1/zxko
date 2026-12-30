@@ -1,0 +1,30 @@
+<!--{"title":"Minecraft Block Art Generator for Bedrock: Picture to Blocks | Nimdoo","description":"Turn a picture into Minecraft block art with concrete, wool and terracotta. Get a block list, a building plan and an add-on that builds it for you.","class":"tool","script":"block-art.js","tool":"Minecraft Block Art Generator"}-->
+<h1>Block Art</h1>
+<p class="lead">Turn a picture into real blocks. Build it yourself from the plan, or let the add-on place it in one command.</p>
+<div class="bench px">
+<div>
+<label class="drop" id="drop"><input type="file" accept="image/*"><b>Choose a picture</b>Logos, faces and pixel art work best.</label>
+<label>Width: <span id="widthv">64</span> blocks<input id="width" type="range" min="8" max="96" value="64"></label>
+<fieldset><legend>Blocks to use</legend><label class="check"><input type="checkbox" name="family" value="concrete" checked>Concrete</label><label class="check"><input type="checkbox" name="family" value="wool" checked>Wool</label><label class="check"><input type="checkbox" name="family" value="terracotta" checked>Terracotta</label></fieldset>
+<label class="check"><input id="dither" type="checkbox">Mix blocks for smoother colors</label>
+<fieldset><legend>Build it as</legend><div class="seg"><label><input type="radio" name="layout" value="wall" checked>A wall</label><label><input type="radio" name="layout" value="floor">A floor</label></div></fieldset>
+<label>Name<input id="name" maxlength="40" placeholder="Block art"></label>
+<div><h2>Blocks you need</h2><br><ul class="mats" id="mats"></ul></div>
+</div>
+<div class="view"><div class="stick">
+<canvas id="preview" role="img" aria-label="Your picture made of blocks"></canvas>
+<p class="hint" id="size" aria-live="polite"></p>
+<button class="btn px" id="make">Download add-on</button>
+<button type="button" class="btn alt px" id="picture">Save plan as picture</button>
+<div class="done" id="done" role="status"></div><div class="fail" id="fail" role="alert"></div>
+</div></div>
+</div>
+<section class="text px">
+<h2>Build it with one command</h2>
+<ol><li>Download the add-on, open the file and activate it in your world. Turn cheats on.</li><li>Go to an open area and face north. The sun rises in the east, so north is to the left of the sunrise.</li><li>Type the command shown after the download. A wall appears 5 blocks in front of you, a floor starts at your feet.</li></ol>
+<p>The command replaces whatever is already there, so try it in a copy of your world first.</p>
+<h2>Good to know</h2>
+<h3>Why is 96 blocks the limit?</h3><p>Minecraft stops a function after 10,000 commands. A 96 × 96 picture always fits under that.</p>
+<h3>The colors look a little different in the game. Why?</h3><p>Each block is matched by its average color, and light and shaders change how it looks. Concrete alone gives the cleanest result for logos.</p>
+</section>
+<nav class="more" aria-label="Other tools">{{OTHERS}}</nav>

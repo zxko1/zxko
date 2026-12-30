@@ -1,0 +1,30 @@
+<!--{"title":"Minecraft Bedrock Block Maker: Custom Block Add-on | Nimdoo","description":"Create a custom Minecraft Bedrock block from your own textures. Set light, hardness, sound and a recipe, preview it as a cube and download a free .mcaddon.","class":"tool","script":"block-maker.js","tool":"Minecraft Bedrock Block Maker"}-->
+<h1>Block Maker</h1>
+<p class="lead">Design a new block for Minecraft Bedrock. Use one picture for every side, or give the top and bottom their own.</p>
+<div class="bench px">
+<div>
+<label class="drop" id="drop-side"><input type="file" accept="image/*"><b>Choose a picture</b><span>Used on every side</span></label>
+<div class="row"><label class="drop" id="drop-top"><input type="file" accept="image/*"><b>Top</b><span>Optional</span></label><label class="drop" id="drop-bottom"><input type="file" accept="image/*"><b>Bottom</b><span>Optional</span></label></div>
+<label>Name<input id="name" maxlength="40" placeholder="Tide Tile"></label>
+<div class="row"><label>Time to break<select id="hardness"><option value="0.2">Like leaves</option><option value="0.8">Like wool</option><option value="2" selected>Like stone</option><option value="6">Like iron</option><option value="30">Very slow</option></select></label>
+<label>Sound<select id="sound"><option value="stone">Stone</option><option value="wood">Wood</option><option value="metal">Metal</option><option value="glass">Glass</option><option value="cloth">Wool</option><option value="grass">Grass</option><option value="sand">Sand</option></select></label></div>
+<label>Light: <span id="lightv">0</span><input id="light" type="range" min="0" max="15" value="0"></label>
+<label class="check"><input id="see" type="checkbox">Has see-through parts, like glass</label>
+<fieldset><legend>Recipe (optional)</legend><p class="hint">Choose an item, then tap the slots it goes in. Tap again to clear a slot.</p><br><div class="craft" id="craft"></div><br><div class="row"><label>Made per craft<input id="count" type="number" min="1" max="64" value="1"></label></div><br><button type="button" class="btn alt px" id="clear">Clear recipe</button></fieldset>
+</div>
+<div class="view"><div class="stick">
+<canvas id="preview" role="img" aria-label="Preview of your block as a cube"></canvas>
+<fieldset><legend>Texture size</legend><div class="seg"><label><input type="radio" name="size" value="16" checked>16 × 16</label><label><input type="radio" name="size" value="32">32 × 32</label><label><input type="radio" name="size" value="64">64 × 64</label></div></fieldset>
+<button class="btn px" id="make">Download add-on</button>
+<div class="done" id="done" role="status"></div><div class="fail" id="fail" role="alert"></div>
+</div></div>
+</div>
+<section class="text px">
+<h2>Textures that tile well</h2>
+<p>Blocks sit side by side, so the left edge of your picture meets its right edge. Keep both edges similar in color and the wall looks continuous. A thin border on every side makes tiles instead.</p>
+<h2>Good to know</h2>
+<h3>How bright is each light level?</h3><p>A torch gives light level 14 and glowstone gives 15. Level 0 means the block doesn't glow.</p>
+<h3>What happens when I break it?</h3><p>The block drops itself, so you can move it around like any other block.</p>
+<h3>Can I make stairs or slabs?</h3><p>Not yet. Block Maker makes full cubes for now.</p>
+</section>
+<nav class="more" aria-label="Other tools">{{OTHERS}}</nav>
